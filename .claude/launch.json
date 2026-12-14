@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "focustech-next",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "port": 3000
+    },
+    {
+      "name": "focustech-legacy",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["legacy-static/dev_server.py", "4173"],
+      "port": 4173
+    }
+  ]
+}

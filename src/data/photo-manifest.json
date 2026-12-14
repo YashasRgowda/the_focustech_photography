@@ -1,0 +1,471 @@
+{
+ "baby-portrait": {
+  "w": 3072,
+  "h": 4608,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "color": "#b39f9d"
+ },
+ "babyshower-blessing": {
+  "w": 2000,
+  "h": 3000,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "color": "#775e5e"
+ },
+ "babyshower-portrait": {
+  "w": 2000,
+  "h": 3000,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "color": "#8e7f7c"
+ },
+ "babyshower-smile": {
+  "w": 2000,
+  "h": 3000,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "color": "#7f765e"
+ },
+ "babyshower-yellow": {
+  "w": 2336,
+  "h": 3504,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "color": "#8f7f56"
+ },
+ "birthday-balloons": {
+  "w": 3000,
+  "h": 2000,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "color": "#b69aa1"
+ },
+ "birthday-princess": {
+  "w": 2000,
+  "h": 3000,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "color": "#c4b6b5"
+ },
+ "birthday-sailor": {
+  "w": 2336,
+  "h": 3504,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "color": "#acc0cf"
+ },
+ "birthday-sunflower": {
+  "w": 2336,
+  "h": 3504,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "color": "#b0a372"
+ },
+ "engagement-forehead": {
+  "w": 1824,
+  "h": 2736,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "color": "#90766d"
+ },
+ "engagement-ring-closeup": {
+  "w": 2336,
+  "h": 3504,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "color": "#6b6e71"
+ },
+ "engagement-ring-drop": {
+  "w": 1824,
+  "h": 2736,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "color": "#c0c0ba"
+ },
+ "engagement-ring-exchange": {
+  "w": 3504,
+  "h": 2336,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "color": "#b5a5a9"
+ },
+ "engagement-rings-monochrome": {
+  "w": 3504,
+  "h": 2336,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "color": "#6b6b6b"
+ },
+ "engagement-rings-rose": {
+  "w": 3504,
+  "h": 2336,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "color": "#1e1818"
+ },
+ "events-inauguration": {
+  "w": 1920,
+  "h": 1080,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "color": "#777168"
+ },
+ "events-utsava": {
+  "w": 2000,
+  "h": 3000,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "color": "#784f39"
+ },
+ "events-utsava-detail": {
+  "w": 2000,
+  "h": 3000,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "color": "#8e6c57"
+ },
+ "film-kiran-mary": {
+  "w": 1920,
+  "h": 1080,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "color": "#989393"
+ },
+ "film-red-and-gold": {
+  "w": 3840,
+  "h": 2160,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "color": "#78665b"
+ },
+ "film-vasuki-balaji": {
+  "w": 1920,
+  "h": 832,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "color": "#99b5bb"
+ },
+ "maternity-blush": {
+  "w": 2000,
+  "h": 3000,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "color": "#827c7a"
+ },
+ "maternity-kiss": {
+  "w": 2336,
+  "h": 3504,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "color": "#67433f"
+ },
+ "maternity-lanterns": {
+  "w": 2000,
+  "h": 3000,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "color": "#573828"
+ },
+ "maternity-swing": {
+  "w": 2000,
+  "h": 3000,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "color": "#8c8a67"
+ },
+ "maternity-temple": {
+  "w": 3504,
+  "h": 2336,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "color": "#908c84"
+ },
+ "newborn-chair": {
+  "w": 2008,
+  "h": 3008,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "color": "#c4cdce"
+ },
+ "newborn-heart": {
+  "w": 3008,
+  "h": 2008,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "color": "#d0cdd7"
+ },
+ "newborn-moon": {
+  "w": 3008,
+  "h": 2008,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "color": "#555256"
+ },
+ "newborn-swing": {
+  "w": 3008,
+  "h": 2008,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "color": "#474656"
+ },
+ "prewedding-blue-gown": {
+  "w": 3000,
+  "h": 2000,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "color": "#4f5d66"
+ },
+ "prewedding-curtains": {
+  "w": 2336,
+  "h": 3504,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "color": "#5a4647"
+ },
+ "prewedding-golden-grass": {
+  "w": 1986,
+  "h": 2979,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "color": "#574625"
+ },
+ "prewedding-lake-reflection": {
+  "w": 3000,
+  "h": 2000,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "color": "#77746c"
+ },
+ "prewedding-lightbulb": {
+  "w": 2000,
+  "h": 3000,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "color": "#391619"
+ },
+ "prewedding-lotus-boat": {
+  "w": 3000,
+  "h": 2000,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "color": "#8d9389"
+ },
+ "prewedding-moonlight": {
+  "w": 3000,
+  "h": 2000,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "color": "#382a1c"
+ },
+ "prewedding-palace": {
+  "w": 3000,
+  "h": 2000,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "color": "#927157"
+ },
+ "wedding-blessings": {
+  "w": 3504,
+  "h": 2336,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "color": "#ae8b7c"
+ },
+ "wedding-bride-portrait": {
+  "w": 2336,
+  "h": 3504,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "color": "#714b37"
+ },
+ "wedding-forehead-kiss": {
+  "w": 3000,
+  "h": 2000,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "color": "#98a9a5"
+ },
+ "wedding-garlands": {
+  "w": 2000,
+  "h": 3000,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "color": "#9d8e87"
+ },
+ "wedding-golden-door": {
+  "w": 3504,
+  "h": 2336,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "color": "#aa8960"
+ },
+ "wedding-mandap": {
+  "w": 3000,
+  "h": 2000,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "color": "#8f6b60"
+ },
+ "wedding-white-veil": {
+  "w": 2000,
+  "h": 3000,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "color": "#b4a5a6"
+ }
+}
